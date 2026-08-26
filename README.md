@@ -98,5 +98,6 @@ The Power BI dashboard (single page) includes:
 ---
 
 ## Author
-**Shailendri Nishad**
-[LinkedIn](https://www.linkedin.com/in/shailendri-nishad-59b13027b) · [GitHub](https://github.com/shailendri-nishad)
+
+**Shailee Nishad**
+[LinkedIn](https://www.linkedin.com/in/shailee-nishad-59b13027b/) · [GitHub](https://github.com/shailee-nishad)
